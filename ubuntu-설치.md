@@ -8,12 +8,14 @@ https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 �
 
   - **사전 패키지 설치**
 
-    - sudo apt-get update
-sudo apt-get install build-essential fakeroot lzma lzop libncurses5-dev:amd64
+    ```c
+    sudo apt-get update
+    sudo apt-get install build-essential fakeroot lzma lzop libncurses5-dev:amd64
 
-sudo apt-get install make
-sudo apt-get install gcc
-sudo apt-get install device-tree-compiler
-sudo apt-get install bc
+    sudo apt-get install make
+    sudo apt-get install gcc
+    sudo apt-get install device-tree-compiler
+    sudo apt-get install bc
 
-git config --global user.email "you@example.com"
+    git config --global user.email "you@example.com"
+    ```
