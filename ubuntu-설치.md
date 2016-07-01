@@ -34,3 +34,15 @@ https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 �
     make ARCH=arm CROSS_COMPILE=${CC} socfpga_de0_nano_soc_defconfig
     make ARCH=arm CROSS_COMPILE=${CC} u-boot-with-spl.sfp
     ```
+
+  - **linux kernel**
+    ```
+    git clone https://github.com/RobertCNelson/socfpga-kernel-dev
+    cd socfpga-kernel-dev/
+    ```
+    ```
+    git checkout origin/v4.5.x -b tmp
+    ```
+    ```
+    ./build_kernel.sh
+    ```
