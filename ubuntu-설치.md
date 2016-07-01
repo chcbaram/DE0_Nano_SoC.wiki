@@ -17,9 +17,20 @@ https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 �
     git config --global user.email "you@example.com"
     ```
 
-  - GCC 설치
+  - **gcc 설치**
      ```
      wget -c https://releases.linaro.org/components/toolchain/binaries/5.3-2016.02/arm-linux-gnueabihf/gcc-linaro-5.3-2016.02-x86_64_arm-linux-gnueabihf.tar.xz     
      tar xf gcc-linaro-5.3-2016.02-x86_64_arm-linux-gnueabihf.tar.xz
      export CC=`pwd`/gcc-linaro-5.3-2016.02-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf-
      ```
+
+  - **uboot**
+    ```
+    wget -c https://rcn-ee.com/repos/git/u-boot-patches/v2016.05/0001-de0_nano-fixes.patch  
+    patch -p1 < 0001-de0_nano-fixes.patch
+    ```
+    ```
+    make ARCH=arm CROSS_COMPILE=${CC} distclean
+    make ARCH=arm CROSS_COMPILE=${CC} socfpga_de0_nano_soc_defconfig
+    make ARCH=arm CROSS_COMPILE=${CC} u-boot-with-spl.sfp
+    ```
