@@ -3,9 +3,6 @@
 https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 설치법을 따라하면서 일부 추가할 사항을 정리해보았다.
 
 
-  - **참고 사이트**
-    - http://fpga.kice.tokyo/
-
   - **사전 패키지 설치**
 
     ```c
