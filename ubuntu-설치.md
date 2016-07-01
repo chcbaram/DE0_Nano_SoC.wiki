@@ -26,6 +26,12 @@ https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 �
 
   - **uboot**
     ```
+    git clone https://github.com/u-boot/u-boot
+    cd u-boot/
+    git checkout v2016.05 -b tmp
+    ```
+
+    ```
     wget -c https://rcn-ee.com/repos/git/u-boot-patches/v2016.05/0001-de0_nano-fixes.patch  
     patch -p1 < 0001-de0_nano-fixes.patch
     ```
