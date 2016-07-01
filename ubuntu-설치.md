@@ -62,3 +62,12 @@ https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 �
     tar xf ubuntu-16.04-minimal-armhf-2016-06-06.tar.xz
     ```
 
+
+  - **sd card 파티션**
+    ```
+    sudo sfdisk --unit M ${DISK} <<-__EOF__
+    1,1,0xA2,
+    2,4096,0x83,
+    ,,,-
+    __EOF__
+    ```
