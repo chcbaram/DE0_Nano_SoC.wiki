@@ -2,7 +2,7 @@
  * [[Home]] 
 
 ###### Linux
- * [[ubuntu 설치]]
+ * [[Ubuntu 설치|ubuntu 설치]]
  
 
 
