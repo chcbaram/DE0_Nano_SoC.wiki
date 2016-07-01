@@ -46,3 +46,13 @@ https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 �
     ```
     ./build_kernel.sh
     ```
+
+  - **root file system**
+    - Ubuntu 16.04 LTS
+      - id : ubuntu
+      - pw : temppwd
+    ```
+    wget -c https://rcn-ee.com/rootfs/eewiki/minfs/ubuntu-16.04-minimal-armhf-2016-06-06.tar.xz
+    tar xf ubuntu-16.04-minimal-armhf-2016-06-06.tar.xz
+    ```
+
