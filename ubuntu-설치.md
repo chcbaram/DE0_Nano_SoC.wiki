@@ -1,4 +1,4 @@
-## ubuntu 16.04 LTS 설치 
+## Ubuntu 16.04 LTS 설치 
 
 https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 설치법을 따라하면서 일부 추가할 사항을 정리해보았다.
 
