@@ -75,8 +75,8 @@ https://eewiki.net/display/linuxonarm/DE0-Nano-SoC+Kit 사이트의 우분투 �
     - >= 2.26
     ```
     sudo sfdisk ${DISK} <<-__EOF__
-    1,1,0xA2,
-    2,4096,0x83,
+    1,1M,0xA2,
+    2M,4096M,0x83,
     ,,,-
     __EOF__
     ```
